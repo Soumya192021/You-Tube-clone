@@ -1,0 +1,287 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/* Top navbar */
+.first-nav {
+    height: 56px;
+    background-color: rgb(205, 177, 18);
+    width: 100%;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1001;
+}
+
+.menu-button{
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+    font-size: 20px;
+    margin-left: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hover-bg-change:hover{
+    background-color: rgb(152, 140, 69);
+}
+
+.logo{
+    padding: 18px 14px 18px 16px;
+}
+
+.search{
+    width:640px;
+    height:40px;
+    margin: 0px 0px 0px 209px;
+    padding: 0px 0px 0px 4px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.nav-search{
+    width: 536px;
+    height: 40px;
+    margin: 0px 0px 0px 32px;
+    padding: 0px 4px 0px 16px;
+    background-color: rgb(205, 176, 15);
+    border: 1px solid rgb(202, 188, 110);
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+.nav-search:hover{
+    border: 1px solid blue;
+}
+.input-search{
+    width: 512px;
+    height: 24px;
+    margin-top: 7px;
+    background-color: rgb(205, 176, 15);
+    border: none;
+    outline: none;
+    background: transparent;
+    border-bottom-left-radius: 20px;
+    border-top-left-radius: 20px;
+}
+
+.nav-search-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    width: 64px;
+    border: 1px solid rgb(202, 188, 110);
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    background-color: rgb(202, 188, 110);
+}
+.icon {
+    font-size: 20px;
+}
+
+.voice{
+    border: 1px solid rgb(202, 188, 110);
+    border-radius: 50%;
+    height: 35px;
+    width: 35px;
+    margin-left: 15px;
+    background-color: rgb(202, 188, 110);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.create{
+    height: 36px;
+    width: 97px;
+    border: 1px solid rgb(202, 188, 110);
+    border-radius: 30px;
+    margin-left: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(202, 188, 110);   
+}
+.create-icon{
+    font-size: 30px;
+}
+
+.notifaction{
+    border: 1px solid rgb(202, 188, 110);
+    border-radius: 50%;
+    height: 35px;
+    width: 35px;
+    margin-left: 15px;
+    background-color: rgb(202, 188, 110);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.user{
+    padding-top: 7px;
+    padding-left: 23px;
+}
+.user .ac {
+    border-radius: 50%;
+}
+/* left nav sidebar */
+.side-bar {
+    position: fixed;
+    top: 56px; /* Below the fixed navbar */
+    left: 0;
+    height: calc(100vh - 56px); /* Full height minus top navbar */
+    width: 216px;
+    background-color: rgb(205, 176, 15);
+    overflow-y: auto;
+    z-index: 1000;
+    padding: 0 10px;
+}
+.side-bar::-webkit-scrollbar{
+    display: none;
+}
+.side-boder{
+    border-bottom: 2px solid rgb(202, 188, 110);
+    padding: 10px 0;
+}
+.side-about{
+    height: 40px;
+    width: 180px;
+    padding-left: 25px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+}
+.side-about:hover{
+    background-color: rgb(152, 140, 69);
+}
+.side-about .a-href{
+    color: black;
+    padding-left: 25px;
+    text-decoration: none;
+}
+.sub{
+    padding-left: 25px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+.side-about .ac{
+    border-radius: 50%;
+}
+.youtubeKids {
+    margin-left: -7px;
+}
+.side-boder .about{
+    padding: 10px 20px 0px;
+}
+
+/* panel bar */
+.panel-bar{
+    display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    white-space: nowrap;
+    background-color: rgb(205, 177, 18);
+    padding: 10px 12px;
+    gap: 10px;
+    border-bottom: 1px solid rgb(205, 177, 18);
+    position: sticky;
+    top: 60px; /* adjust to match your navbar height */
+    z-index: 9;
+    margin-top: 52px;
+    margin-left: 210px;
+}
+.panel-bar::-webkit-scrollbar {
+    display: none; /* hide scrollbar */
+}
+/* .panel-bar .panel-content{
+    padding: 8px 12px;
+    background-color: rgb(205, 177, 18);
+    border-radius: 10px;
+    margin-right: 10px;
+    flex: 0 0 auto;
+} */
+.panel-bar .panel-content .a-href{
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: rgb(202, 188, 110);
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 14px;
+    transition: background-color 0.3s;
+    white-space: nowrap;
+}
+.panel-bar .panel-content .a-href:hover{
+    background-color: rgb(152, 140, 69);
+}
+/* Main body */
+main {
+    margin-left: 190px; /* Same as sidebar width */
+    padding-top: -1px;  /* To account for the fixed navbar */
+    height: 100%;
+    background-color: rgb(205, 177, 18);
+}
+.main-content{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: rgb(205, 177, 18);
+    padding: 24px 0px 0px;
+}
+.box{
+    height: 325px;
+    width: 400px;
+    background-color: rgb(205, 177, 18);
+    border: 2px;
+}
+.box-content .box-img{
+    height: 225px;
+    width: 400px;
+    background-size: cover;
+    border-radius: 12px;
+}
+.video-about{
+    height: 100px;
+    width: 400px;
+}
+.video-logo{
+    display: inline-block;
+}
+.video-logo .ac{
+    margin-top: 10px;
+    border-radius: 50%;
+}
+.video-name{
+    display: inline-block;
+    height: 44px;
+    width: 328px;
+    margin-left: 5px;
+}
+.icon-dot{
+    display: inline-block;
+    width: 24px;
+    vertical-align: middle;
+}
+.icon-dot .dot{
+    display: inline-block;
+    padding-left: 9px;
+}
+.video-about .chanel{
+    margin-left: 44px;
+}
+.video-about .view{
+    display: inline-block;
+    margin-left: 44px;  
+}
+.video-about .days{
+    display: inline-block;
+}
